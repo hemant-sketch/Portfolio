@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="fanta.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="/">Hemant Chauhan</a>
+      <nav>
+        <a target="_blank" href="https://github.com/hemant-sketch"
+          ><i class="fa-brands fa-github"></i
+        ></a>
+        <a
+          target="_blank"
+          href="https://www.linkedin.com/in/hemant-chauhan-a84727387/"
+          ><i class="fa-brands fa-linkedin"></i
+        ></a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="intro-header">
+          <h1>Hello! I am Hemant...</h1>
+          <p>Software Developer</p>
+        </div>
+        <h5 class="intro-description">
+          "From algorithms to applications—software developer in action. Based
+          in Dehradun, I enjoy playing music, sparring, and building all kinds
+          of fun and useful web applications!"
+        </h5>
+        <div class="links-container">
+          <i class="fa-solid link-arrow fa-arrow-right"></i>
+          <!-- <a target="_blank" href="mailto:hemantschauhan042@gmail.com">Email me</a> -->
+          <a href="mailto:hemantschauhan042@gmail.com">Email me</a>
+          <a target="_blank" href="https://github.com/hemant-sketch">Github</a>
+          <a
+            target="_blank"
+            href="https://www.linkedin.com/in/hemant-chauhan-a84727387/"
+            >Linkedin</a
+          >
+        </div>
+
+        <div id="play-game">
+          <button onclick="playGame()">Play game??</button>
+        </div>
+        <div style="display: none" class="color-div">
+          <h4>Pick a color</h4>
+          <p style="display: none">Great..now its ruined!</p>
+          <input
+            type="color"
+            id="color-picker"
+            onChange="changeColor()"
+            value="#0084ff"
+          />
+          <button style="display: none" onClick="resetColor()">Reset</button>
+        </div>
+
+        <!-- <div id="joke">
+                <button onClick="">Get Joke? 🤨</button>
+            </div> -->
+      </section>
+      <section>
+        <h2>Skills</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Area</th>
+              <th>Technologies</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Programming Languages</td>
+              <td>Java | C++ | NextJS | JavaScript (ES6+)</td>
+            </tr>
+            <tr>
+              <td>Frontend Development</td>
+              <td>
+                HTML5 | CSS3 | React.js | Next.js | Redux/Redux Toolkit |
+                Context API | EJS | Bootstrap | Tailwind CSS | Material UI
+              </td>
+            </tr>
+            <tr>
+              <td>Backend Development</td>
+              <td>
+                Node.js | Express.js | RESTful APIs | MVC Architecture | JSON
+                Web Tokens(JWT)
+              </td>
+            </tr>
+            <tr>
+              <td>Databases</td>
+              <td>MongoDB | Mongoose | SQL | PostreSQL | Firebase</td>
+            </tr>
+            <tr>
+              <td>DevOps & Tools</td>
+              <td>
+                Docker | CI/CD | Kubernetes | Postman | Git | GitHub | Render |
+                Netlify | Vercel
+              </td>
+            </tr>
+            <tr>
+              <td>Testing</td>
+              <td>Jest</td>
+            </tr>
+            <tr>
+              <td>Other Technologies</td>
+              <td>Stripe Integration | WebRTC | Socket.io</td>
+            </tr>
+            <tr>
+              <td>Core Concepts</td>
+              <td>
+                Data Structures and Algorithms (DSA) | Object-Oriented
+                Programming (OOPs)
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Latest Projects</h2>
+        <div class="cards-grid">
+
+          <!-- Project Card 1 -->
+          <div class="project-card">
+            <div class="text-div">
+              <p>6/05/2025</p>
+              <h4>BearBnb</h4>
+              <div class="tech-list">
+                <div class="card-button-secondary"><p>Node.js</p></div>
+                <div class="card-button-secondary"><p>Express.js</p></div>
+                <div class="card-button-secondary">
+                  <p>MongoDB / Mongoose</p>
+                </div>
+                <div class="card-button-secondary"><p>EJS</p></div>
+                <div class="card-button-secondary"><p>Passport.js</p></div>
+                <div class="card-button-secondary"><p>BootStrap</p></div>
+              </div>
+              <p>
+                - Developed a full-stack Airbnb clone using MongoDB, Mongoose,
+                Express.js, Node.js, Passport.js, and EJS.<br />
+                - Implemented secure user authentication and session
+                management.<br />
+                - Built CRUD functionality for listings, allowing users to add,
+                update, and delete properties.<br />
+                - Enabled users to post reviews and comments on listings.<br />
+                - Integrated flash messaging for real-time user feedback.<br />
+                - Successfully deployed the application on Render.
+              </p>
+              <div class="project-links">
+                <a target="_blank" href="https://bearbnb-webapp.onrender.com"
+                  >Live</a
+                >
+                <a
+                  target="_blank"
+                  href="https://github.com/hemant-sketch/BearBnb_webApp"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+            <div class="img-div">
+              <img
+                class="big-img"
+                src="./public/BearBnb.png"
+                alt="BearBnb thumbnail"
+              />
+            </div>
+          </div>
+
+          <!-- Project Card 2 -->
+          <div class="project-card">
+            <div class="text-div">
+              <p>16/06/2025</p>
+              <h4>Iron Days</h4>
+              <div class="tech-list">
+                <div class="card-button-secondary"><p>React.js</p></div>
+                <div class="card-button-secondary">
+                  <p>CSS / Responsive Design</p>
+                </div>
+                <div class="card-button-secondary">
+                  <p>LocalStorage / Client-side Persistence</p>
+                </div>
+                <div class="card-button-secondary">
+                  <p>State Management with React Hooks</p>
+                </div>
+                <div class="card-button-secondary">
+                  <p>Dynamic Component Rendering</p>
+                </div>
+              </div>
+              <p>
+                - Developed a workout planning and tracking web application
+                using React.js and CSS.<br />
+                - Implemented multi-day workout programs with sequential day
+                unlocking.<br />
+                - Created exercise modals displaying detailed information for
+                each exercise.<br />
+                - Enabled tracking of sets, reps, and max weights for each
+                exercise.<br />
+                - Allowed users to save and complete workouts, with progress
+                persisted in LocalStorage.
+              </p>
+
+              <div class="project-links">
+                <a target="_blank" href="https://irondays.netlify.app/">Live</a>
+                <a
+                  target="_blank"
+                  href="https://github.com/hemant-sketch/IronDays"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+            <div class="img-div">
+              <img
+                class="big-img"
+                src="./public/IronDays.png"
+                alt="IronDays thumbnail"
+              />
+            </div>
+          </div>
+
+          <!-- Project Card 3 -->
+          <div class="project-card">
+            <div class="text-div">
+              <p>10/07/2025</p>
+              <h4>SpendSavvy</h4>
+              <div class="tech-list">
+                <div class="card-button-secondary">
+                  <p>React.js & Next.js</p>
+                </div>
+                <div class="card-button-secondary">
+                  <p>Firebase (Auth & Firestore)</p>
+                </div>
+                <div class="card-button-secondary">
+                  <p>React Context API & Hooks</p>
+                </div>
+              </div>
+              <p>
+                - Developed a subscription management web application with
+                real-time CRUD functionality using Firestore.<br />
+                - Implemented secure user authentication with Firebase Auth,
+                including signup, login, and logout.<br />
+                - Built a dynamic dashboard displaying subscription cards with
+                cost, status, billing frequency, and notes.<br />
+                - Managed global state using React Context API and Hooks for a
+                seamless user experience.<br />
+                - Created responsive forms with validation for adding and
+                editing subscriptions, including category, payment method, and
+                start date.
+              </p>
+
+              <div class="project-links">
+                <a
+                  target="_blank"
+                  href="https://spendsavvy-tracker.netlify.app/ "
+                  >Live</a
+                >
+                <a
+                  target="_blank"
+                  href="https://github.com/hemant-sketch/SpendSavvy"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+            <div class="img-div">
+              <img
+                class="big-img"
+                src="./public/SpendSavvy.png"
+                alt="SpendSavvy thumbnail"
+              />
+            </div>
+          </div>
+
+          <!-- Project Card 4 -->
+          <div class="project-card">
+            <div class="text-div">
+              <p>29/07/2025</p>
+              <h4>Networx</h4>
+              <div class="tech-list">
+                <div class="card-button-secondary"><p>Node.js</p></div>
+                <div class="card-button-secondary"><p>Express.js</p></div>
+                <div class="card-button-secondary">
+                  <p>MongoDB / Mongoose</p>
+                </div>
+                <div class="card-button-secondary">
+                  <p>React.js / Next.js</p>
+                </div>
+                <div class="card-button-secondary"><p>Redux Toolkit</p></div>
+                <div class="card-button-secondary"><p>JWT for auth</p></div>
+              </div>
+              <p>
+                - Developed a LinkedIn-style social networking platform using
+                Node.js, Express.js, MongoDB, React.js, Next.js, and Redux
+                Toolkit.<br />
+                - Implemented JWT-based authentication for secure user login and
+                access control.<br />
+                - Built user profile management features including viewing and
+                editing profiles.<br />
+                - Enabled sending and receiving connection requests and viewing
+                all users.<br />
+                - Designed dashboard layouts for an intuitive user
+                experience.<br />
+                - Deployed the application on Render for live accessibility.
+              </p>
+
+              <div class="project-links">
+                <a target="_blank" href="https://networx-web-app.vercel.app/"
+                  >Live</a
+                >
+                <a
+                  target="_blank"
+                  href="https://github.com/hemant-sketch/Networx_webApp"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+            <div class="img-div">
+              <img
+                class="big-img"
+                src="./public/Networx.png"
+                alt="Networx thumbnail"
+              />
+            </div>
+          </div>
+
+          <!-- Project Card 5 -->
+          <div class="project-card">
+            <div class="text-div">
+              <p>3/09/2025</p>
+              <h4>Nerdy Decals</h4>
+              <div class="tech-list">
+                <div class="card-button-secondary">
+                  <p>Next.js & React.js</p>
+                </div>
+                <div class="card-button-secondary"><p>Stripe API</p></div>
+                <div class="card-button-secondary">
+                  <p>Context API / State Management</p>
+                </div>
+                <div class="card-button-secondary">
+                  <p>RESTful API Integration</p>
+                </div>
+                <div class="card-button-secondary">
+                  <p>Responsive Design & CSS</p>
+                </div>
+              </div>
+              <p>
+                - Developed "NerdyDecals," a full-stack e-commerce web app using
+                Next.js, React.js, and Stripe.<br />
+                - Integrated Stripe for secure checkout, dynamic products, and
+                real-time payment sessions.<br />
+                - Managed global state with React Context API for cart
+                operations and product tracking.<br />
+                - Built responsive UI with product catalog, cart, and checkout
+                flow.<br />
+                - Deployed the application with environment-secured
+                configuration and real-time interactivity.
+              </p>
+
+              <div class="project-links">
+                <a target="_blank" href="https://nerdydecals.onrender.com/"
+                  >Live</a
+                >
+                <a
+                  target="_blank"
+                  href="https://github.com/hemant-sketch/NerdyDecals"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+            <div class="img-div">
+              <img
+                class="big-img"
+                src="./public/NerdyDecals.png"
+                alt="NerdyDecals thumbnail"
+              />
+            </div>
+          </div>
+
+          <!-- Project Card 6 -->
+          <div class="project-card">
+            <div class="text-div">
+              <p>10/10/2025</p>
+              <h4>Parlons</h4>
+              <div class="tech-list">
+                <div class="card-button-secondary"><p>React.js</p></div>
+                <div class="card-button-secondary"><p>Material-UI</p></div>
+                <div class="card-button-secondary"><p>Node.js</p></div>
+                <div class="card-button-secondary"><p>Express.js</p></div>
+                <div class="card-button-secondary"><p>MongoDB</p></div>
+                <div class="card-button-secondary"><p>Socket.io</p></div>
+                <div class="card-button-secondary"><p>WebRTC</p></div>
+              </div>
+              <p>
+                - Developed "Parlons," a full-stack video conferencing web app
+                using React.js, Material-UI, Node.js, Express.js, MongoDB,
+                Socket.io, and WebRTC.<br />
+                - Implemented real-time multi-user video calls with WebRTC and
+                Socket.io signaling.<br />
+                - Built secure user authentication with hashed passwords and
+                token-based sessions.<br />
+                - Created chat and meeting history features with MongoDB for
+                persistent user activity.<br />
+                - Designed responsive UI supporting video/audio toggle, screen
+                sharing, dynamic participant views, and real-time chat
+                interactions.
+              </p>
+
+              <div class="project-links">
+                <a target="_blank" href="https://parlonsfrontend.onrender.com"
+                  >Live</a
+                >
+                <a
+                  target="_blank"
+                  href="https://github.com/hemant-sketch/Parlons"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+            <div class="img-div">
+              <img
+                class="big-img"
+                src="./public/Parlons.png"
+                alt="Parlons thumbnail"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        By <a>Hemant Chauhan</a> 🌟 the repo on
+        <a href="https://github.com/hemant-sketch" target="_blank">Github</a>
+      </p>
+    </footer>
+    <script>
+      const body = document.querySelector("body");
+      const colorInput = document.getElementById("color-picker");
+      const colorDiv = document.querySelector(".color-div");
+      const hiddenText = document.querySelector(".color-div p");
+      const resetBtn = document.querySelector(".color-div button");
+      const playBtn = document.getElementById("play-game");
+
+      const playGame = () => {
+        console.log("pressed");
+        colorDiv.style.display = "block";
+        playBtn.style.display = "none";
+      };
+
+      const changeColor = () => {
+        const selectedColor = colorInput.value;
+        body.style.background = selectedColor;
+        resetBtn.style.display = "block";
+        hiddenText.style.display = "block";
+        colorInput.style.display = "none";
+      };
+
+      function resetColor() {
+        body.style.background = "white";
+        colorInput.style.display = "block";
+        hiddenText.style.display = "none";
+        resetBtn.style.display = "none";
+        colorDiv.style.display = "none";
+        playBtn.style.display = "block";
+      }
+
+      // enlarge effect
+      const bigImages = document.querySelectorAll(".big-img");
+      bigImages.forEach((img) => {
+        img.addEventListener("click", () => {
+          if (window.innerWidth >= 640) {
+            img.classList.toggle("enlarged");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
